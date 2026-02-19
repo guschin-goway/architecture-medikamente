@@ -1,0 +1,11 @@
+@startuml PatientRegistration
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+Person(patient, "Пациент", "Вводит личные и медицинские данные")
+System(reception, "Ресепшен", "Регистрирует пациентов и управляет записями")
+System(database, "Централизованная БД", "Хранение PII и медицинских данных с шифрованием и тегированием")
+
+Rel(patient, reception, "Заполняет форму (PII+MED)")
+Rel(reception, database, "Сохраняет данные (шифрование AES-256, RBAC, аудит)")
+
+@enduml

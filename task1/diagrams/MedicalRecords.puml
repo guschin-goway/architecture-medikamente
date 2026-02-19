@@ -1,0 +1,12 @@
+@startuml MedicalRecords
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+Person(doctor, "Медицинский специалист", "Вводит диагнозы и результаты анализов")
+System(lab, "Лаборатория", "Передает результаты анализов через API с токенизацией")
+System(database, "Централизованная БД", "Хранение PII и медицинских данных с шифрованием и тегированием")
+
+Rel(doctor, database, "Вводит данные пациента (шифрование, теги MED/PII)")
+Rel(lab, database, "Отправляет результаты анализа через API (токенизация, авторизация)")
+Rel(database, doctor, "Доступ только к своим пациентам (ABAC/RBAC)")
+
+@enduml
