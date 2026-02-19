@@ -1,0 +1,31 @@
+@startuml C4_PhysicalBoundaries
+!define C4P https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master
+!includeurl C4P/C4_Container.puml
+
+Person(admin, "Administrator", "Сотрудник ресепшена")
+Person(doctor, "Doctor", "Специалист-медик")
+Person(patient, "Patient", "Пациент")
+
+System_Boundary(system, "Clinic System") {
+
+    Container(fileSystem, "File System", "Хранилище файлов на диске")
+    Container(patientData,  "Pacient1-FIO-BD", "Файлы пациента")
+
+    Container_Ext(dataGateway, "Data Access Gateway", "Контролирует доступ к данным")
+    Container_Ext(encryptionService, "Encryption Service", "Шифрует данные")
+    Container_Ext(auditService, "Audit & Compliance", "Ведение журнала действий")
+    Container_Ext(dataAnonService, "Data Anonymization Service", "Анонимизация для аналитики")
+
+    Container_Ext(analyticsLayer, "Analytics Layer", "Аналитика и отчёты")
+    Container_Ext(analyticsStore, "Analytics Data Store", "Анонимизированные данные")
+}
+
+Rel(admin, dataGateway, "Запрос данных")
+Rel(doctor, dataGateway, "Доступ к журналу")
+Rel(dataGateway, patientData, "Чтение/запись файлов")
+Rel(dataGateway, encryptionService, "Шифрование/дешифрование")
+Rel(dataGateway, auditService, "Логирование действий")
+Rel(dataAnonService, analyticsStore, "Предоставление анонимных данных для аналитики")
+Rel(analyticsLayer, analyticsStore, "Аналитические запросы")
+
+@enduml

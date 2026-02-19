@@ -1,0 +1,14 @@
+@startuml Payments
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+Person(patient, "Пациент", "Оплачивает медицинские услуги")
+System(cashier, "Кассир", "Обрабатывает платежи и вводит данные в систему")
+System(accounting, "Бухгалтерия", "Обрабатывает платежи, начисляет зарплату и формирует отчеты")
+System(paymentGateway, "Платежный шлюз", "Обеспечивает безопасные платежи (PCI DSS)")
+
+Rel(patient, cashier, "Оплата через кассу или онлайн")
+Rel(cashier, paymentGateway, "Передача платежа (шифрование TLS)")
+Rel(paymentGateway, accounting, "Синхронизация данных о платежах (аудит и журнал)")
+Rel(accounting, database, "Сохраняет финансовые данные (шифрование, RBAC)")
+
+@enduml

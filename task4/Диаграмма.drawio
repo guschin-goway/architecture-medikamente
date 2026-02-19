@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15" version="29.4.0">
+  <diagram name="Страница-1" id="9oHSOSOzaSZbb0c4M6w6">
+    <mxGraphModel dx="1018" dy="641" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EozkZtouvaKrUMa88n72-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Миграция" vertex="1">
+          <mxGeometry height="60" width="190" x="570" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="EozkZtouvaKrUMa88n72-2" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="EozkZtouvaKrUMa88n72-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="390" as="sourcePoint" />
+            <mxPoint x="440" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EozkZtouvaKrUMa88n72-10" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Инфраструктура" vertex="1">
+          <mxGeometry height="120" width="210" x="340" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="EozkZtouvaKrUMa88n72-14" parent="EozkZtouvaKrUMa88n72-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Недостаток серверов&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Пропускная сеть&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Балансировка нагрузки&lt;/font&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="70" width="210" x="-10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="EozkZtouvaKrUMa88n72-11" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Программное обеспечение" vertex="1">
+          <mxGeometry height="120" width="200" x="90" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="EozkZtouvaKrUMa88n72-12" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Интеграция" vertex="1">
+          <mxGeometry height="120" width="200" x="350" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="EozkZtouvaKrUMa88n72-16" parent="EozkZtouvaKrUMa88n72-12" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Миграция данных&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Синхронизация&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Потеря транзакций&lt;/font&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="-20" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="EozkZtouvaKrUMa88n72-13" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Персонал / Процессы" vertex="1">
+          <mxGeometry height="160" width="240" x="70" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="EozkZtouvaKrUMa88n72-17" parent="EozkZtouvaKrUMa88n72-13" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Недостаток опыта&amp;nbsp;&lt;br&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Недостаток знаний&amp;nbsp;&lt;br&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;DevOps&amp;nbsp;&lt;br&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Неоптимальный CI/CD&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Недостаток тестирования&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Нет автоматизации мониторинга&lt;/font&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="90" width="280" x="-30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="EozkZtouvaKrUMa88n72-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Старые библиотеки&amp;nbsp;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Ошибки API&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Несовместимость&lt;/font&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="70" y="460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
